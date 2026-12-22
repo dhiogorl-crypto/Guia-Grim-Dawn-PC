@@ -1,6 +1,6 @@
 {
- "conteudoVersao": 7,
- "geradoEm": "2026-12-22T23:22:50.782Z",
+ "conteudoVersao": 8,
+ "geradoEm": "2026-12-22T23:25:43.292Z",
  "meta": {
   "titulo": "Druid do Raio",
   "tituloGuia": "Grim Dawn - Druida do Raio (guia leigo, do nivel 1 ao 100 e alem)",
@@ -96,23 +96,23 @@
   {
    "id": "devocao-1",
    "tipo": "Devoção",
-   "titulo": "Gavião",
+   "titulo": "Gavião (não é o Falcão)",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +15 de Acerto Ofensivo (OA)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +15 de Acerto Ofensivo (OA)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-2",
    "tipo": "Devoção",
-   "titulo": "Gavião",
+   "titulo": "Gavião (não é o Falcão)",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +8% de dano critico</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +8% de dano critico</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-3",
    "tipo": "Devoção",
-   "titulo": "Gavião",
+   "titulo": "Gavião (não é o Falcão)",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +3% de OA e -10% no requisito de Agilidade das armas a distancia</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +3% de OA e -10% no requisito de Agilidade das armas a distancia</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-4",
@@ -1129,21 +1129,21 @@
    "tipo": "Santuário",
    "titulo": "Aquífero do Diabo",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Aquífero do Diabo</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Colina Sepulcral (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Devil's Crossing. Desce pro aqueduto embaixo da cidade (Aquífero do Diabo) e vai até o canto norte dele.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 2: Gavião — estrela 1</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Aquífero do Diabo</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Colina Sepulcral (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Devil's Crossing. Desce pro aqueduto embaixo da cidade (Aquífero do Diabo) e vai até o canto norte dele.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 2: Gavião — estrela 1 (não é o Falcão). Se não achar, usa a busca da tela de Devoção e digita Gavião.</p>"
   },
   {
    "id": "santuarios-2",
    "tipo": "Santuário",
    "titulo": "Ribanceira Nebulosa (caverna)",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Ribanceira Nebulosa (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Aquífero do Diabo, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Na Ribanceira Nebulosa, entra na caverna e procura a entrada do lado norte dela — o santuário fica logo ali.</p><p class=\"mt\"><span class=\"chip\">Limpar (matar a onda de monstros)</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 3: Gavião — estrela 2</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Ribanceira Nebulosa (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Aquífero do Diabo, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Na Ribanceira Nebulosa, entra na caverna e procura a entrada do lado norte dela — o santuário fica logo ali.</p><p class=\"mt\"><span class=\"chip\">Limpar (matar a onda de monstros)</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 3: Gavião — estrela 2 (não é o Falcão)</p>"
   },
   {
    "id": "santuarios-3",
    "tipo": "Santuário",
    "titulo": "Passagem Inundada",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Passagem Inundada</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Ribanceira Nebulosa (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Atravessa a Passagem Inundada (a passagem subterrânea perto da ponte) até a saída do canto norte.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 4: Gavião — estrela 3</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Passagem Inundada</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Ribanceira Nebulosa (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Atravessa a Passagem Inundada (a passagem subterrânea perto da ponte) até a saída do canto norte.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 4: Gavião — estrela 3 (não é o Falcão)</p>"
   },
   {
    "id": "santuarios-4",

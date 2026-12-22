@@ -130,10 +130,16 @@ function corpoPontos(n) {
     `<p class="mt"><span class="b">Ponto de atributo:</span> ${esc(atributoCurto(n.atributo))}</p>` +
     `<p class="dim">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>`;
 }
+/* Gavião x Falcão: constelações vizinhas no mapa de devoção; o Space
+ * acrescenta o aviso "(não é o Falcão)" no título e no corpo dos itens
+ * de devoção do Gavião (App.tsx/niveis.ts). Espelhado aqui pro exe. */
+function rotuloConstelacao(p) {
+  return p.constelacao === "Gavião" ? p.constelacao + " (não é o Falcão)" : p.constelacao;
+}
 function corpoDevocao(p) {
   const af = Object.entries(p.afinidade_apos_constelacao).filter(([, v]) => v > 0);
   let h = `<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p>` +
-    `<p class="mt">Abre a Devoção e pega a <strong>estrela ${p.estrela}</strong> da constelação <strong>${esc(p.constelacao)}</strong>.</p>` +
+    `<p class="mt">Abre a Devoção e pega a <strong>estrela ${p.estrela}</strong> da constelação <strong>${esc(rotuloConstelacao(p))}</strong>.</p>` +
     `<p class="mt dim">O que ela te dá: ${esc(p.efeito)}</p>`;
   if (af.length) h += `<p class="sub mt">Afinidade (a "moeda" que destrava as próximas constelações) ao fechar esta: ${af.map(([k, v]) => esc(afinidadeLabel(k, v))).join(" · ")}</p>`;
   return h;
@@ -200,7 +206,7 @@ guia.devocao.ordem.forEach((p, i) => {
   const grupoNum = p.numero <= 38 ? shrineAnchor(p.numero) : 50;
   brutos.push({
     id: `devocao-${i}`, kind: "devocao", index: i, primary, secondary: 3, seq: seq++, grupoNum,
-    item: { id: `devocao-${i}`, tipo: KIND_LABEL.devocao, titulo: p.constelacao, grupo: `Nível ${grupoNum}`, corpo: corpoDevocao(p) },
+    item: { id: `devocao-${i}`, tipo: KIND_LABEL.devocao, titulo: rotuloConstelacao(p), grupo: `Nível ${grupoNum}`, corpo: corpoDevocao(p) },
   });
 });
 const niveis = brutos
