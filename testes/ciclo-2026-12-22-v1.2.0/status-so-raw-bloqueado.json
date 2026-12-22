@@ -1,0 +1,22 @@
+{
+ "modo": "auto-teste-status",
+ "app": "1.2.0",
+ "conteudoAtivo": 3,
+ "res": {
+  "conteudo": {
+   "atualizou": true,
+   "de": 2,
+   "para": 3
+  },
+  "codigo": {
+   "disponivel": false,
+   "versao": "1.2.0"
+  },
+  "erro": null
+ },
+ "mostrouUltimaVersao": false,
+ "mostrouErroConteudo": false,
+ "statusEmitidos": [
+  "2026-12-22T22:07:58.739Z [app] conteudo: Guia atualizado sozinho: conteúdo 2 → 3. Teu progresso ficou."
+ ]
+}

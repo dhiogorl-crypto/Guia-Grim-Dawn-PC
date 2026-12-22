@@ -1,0 +1,18 @@
+{
+ "modo": "auto-teste-status",
+ "app": "1.2.0",
+ "conteudoAtivo": 3,
+ "res": {
+  "conteudo": null,
+  "codigo": {
+   "disponivel": false,
+   "versao": "1.2.0"
+  },
+  "erro": "conteúdo: não consegui baixar o conteúdo por nenhuma rota (api: simulação de teste: rota de conteúdo bloqueada · jsdelivr: simulação de teste: rota de conteúdo bloqueada · raw: simulação de teste: rota de conteúdo bloqueada)"
+ },
+ "mostrouUltimaVersao": false,
+ "mostrouErroConteudo": true,
+ "statusEmitidos": [
+  "2026-12-22T22:07:22.030Z [app] erro: Não deu pra verificar o conteúdo agora: não consegui baixar o conteúdo por nenhuma rota (api: simulação de teste: rota de conteúdo bloqueada · jsdelivr: simulação de teste: rota de conteúdo bloqueada · raw: simulação de teste: rota de conteúdo bloqueada)"
+ ]
+}

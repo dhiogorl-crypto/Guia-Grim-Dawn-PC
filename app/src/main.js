@@ -12,6 +12,9 @@
  *  --auto-teste         : roteiro de teste do ciclo de atualização
  *                         (marca progresso, atualiza, confere). Só
  *                         roda quando chamado explicitamente.
+ *  --auto-teste-status  : teste do status honesto — bloqueia as
+ *                         rotas do conteúdo e roda a verificação
+ *                         manual, gravando as mensagens emitidas.
  *  --userdata <pasta>   : troca a pasta de dados (testes).
  */
 const fs = require("fs");
@@ -28,6 +31,7 @@ function argVal(nome) {
 }
 const MODO_AJUDANTE = argv.includes("--aplicar-update");
 const MODO_TESTE = argv.includes("--auto-teste");
+const MODO_TESTE_STATUS = argv.includes("--auto-teste-status");
 
 const { app, BrowserWindow, ipcMain, net } = require("electron");
 app.disableHardwareAcceleration();
@@ -170,9 +174,14 @@ async function verificarTudo(manual) {
   if (verificando) return { ocupado: true };
   verificando = true;
   const res = { conteudo: null, codigo: null, erro: null };
+  /* O erro do conteúdo é guardado à parte: se ele falhar, a frase
+   * "Tá tudo na última versão" está PROIBIDA — seria mentira, o app
+   * nem conseguiu verificar. Ela só sai quando as DUAS checagens
+   * (conteúdo e release) responderam sem erro. */
+  let erroConteudo = null;
+  try { res.conteudo = await verificarConteudo(); }
+  catch (e) { erroConteudo = e; res.erro = "conteúdo: " + e.message; }
   try {
-    try { res.conteudo = await verificarConteudo(); }
-    catch (e) { res.erro = "conteúdo: " + e.message; }
     const rel = await updater.checkLatestRelease();
     const cmp = updater.compareVersions(rel.version, app.getVersion());
     if (cmp && cmp > 0) {
@@ -180,11 +189,23 @@ async function verificarTudo(manual) {
       await aplicarUpdateCodigo(rel);
     } else {
       res.codigo = { disponivel: false, versao: app.getVersion() };
-      if (manual && !res.conteudo?.atualizou) status("info", "Tá tudo na última versão: programa " + app.getVersion() + ", conteúdo " + ESTADO.conteudo.conteudoVersao + ".");
+      if (manual && !res.conteudo?.atualizou) {
+        if (erroConteudo) {
+          status("erro", "Não deu pra verificar o conteúdo agora: " + erroConteudo.message);
+        } else {
+          status("info", "Tá tudo na última versão: programa " + app.getVersion() + ", conteúdo " + ESTADO.conteudo.conteudoVersao + ".");
+        }
+      }
     }
   } catch (e) {
     res.erro = (res.erro ? res.erro + " · " : "") + e.message;
-    if (manual) status("erro", "Não deu pra verificar agora: " + e.message);
+    if (manual) {
+      if (erroConteudo && !res.conteudo?.atualizou) {
+        status("erro", "Não deu pra verificar o conteúdo agora: " + erroConteudo.message);
+      } else {
+        status("erro", "Não deu pra verificar agora: " + e.message);
+      }
+    }
   } finally { verificando = false; }
   return res;
 }
@@ -288,6 +309,47 @@ async function autoTeste() {
   app.quit();
 }
 
+/* ---------- modo auto-teste de status honesto ---------- */
+/* Simula a rede do usuário em que TODAS as rotas do conteúdo
+ * falham, mas a checagem de release (api.github.com) responde.
+ * Roda a verificação manual de verdade (verificarTudo(true)) e
+ * grava o resultado + as mensagens de status emitidas. Serve pra
+ * provar que, sem conseguir baixar o conteúdo, o app mostra o
+ * erro — e NÃO a frase "Tá tudo na última versão". */
+function fetchBloqueandoConteudo(url, opts) {
+  const u = String(url);
+  /* GUIA_TESTE_BLOQUEAR="a,b,c" troca a lista de bloqueios
+   * (ex.: só raw+jsdelivr, deixando a API passar). Sem a variável,
+   * bloqueia as três rotas do conteúdo. */
+  const lista = process.env.GUIA_TESTE_BLOQUEAR
+    ? process.env.GUIA_TESTE_BLOQUEAR.split(",").map((s) => s.trim()).filter(Boolean)
+    : ["conteudo", "raw.githubusercontent.com", "cdn.jsdelivr.net"];
+  if (lista.some((trecho) => u.includes(trecho))) {
+    return Promise.reject(new Error("simulação de teste: rota de conteúdo bloqueada"));
+  }
+  return net.fetch(url, opts);
+}
+async function autoTesteStatus() {
+  montarEstado();
+  updater.setFetch(fetchBloqueandoConteudo);
+  let logAntes = 0;
+  try { logAntes = fs.statSync(CAMINHO_LOG_UPDATE).size; } catch {}
+  const res = await verificarTudo(true);
+  let linhasNovas = "";
+  try { linhasNovas = fs.readFileSync(CAMINHO_LOG_UPDATE, "utf8").slice(logAntes); } catch {}
+  const resultado = {
+    modo: "auto-teste-status",
+    app: app.getVersion(),
+    conteudoAtivo: ESTADO.conteudo.conteudoVersao,
+    res,
+    mostrouUltimaVersao: linhasNovas.includes("Tá tudo na última versão"),
+    mostrouErroConteudo: linhasNovas.includes("Não deu pra verificar o conteúdo agora"),
+    statusEmitidos: linhasNovas.trim().split("\n").filter(Boolean),
+  };
+  fs.writeFileSync(path.join(USERDATA, "auto-teste-status-resultado.json"), JSON.stringify(resultado, null, 1));
+  app.quit();
+}
+
 /* ---------- janela e IPC (modo normal) ---------- */
 function criarJanela() {
   janela = new BrowserWindow({
@@ -345,6 +407,16 @@ if (MODO_AJUDANTE) {
           JSON.stringify({ versao: app.getVersion(), pid: process.pid, em: new Date().toISOString() }, null, 1));
       } catch {}
       montarEstado();
+      if (MODO_TESTE_STATUS) {
+        await autoTesteStatus().catch((e) => {
+          try {
+            fs.writeFileSync(path.join(USERDATA, "auto-teste-status-resultado.json"),
+              JSON.stringify({ modo: "auto-teste-status", ok: false, motivo: e.message }, null, 1));
+          } catch {}
+          app.quit();
+        });
+        return;
+      }
       if (MODO_TESTE) {
         await autoTeste().catch((e) => { logTeste("erro fatal no auto-teste: " + e.message); app.quit(); });
         return;

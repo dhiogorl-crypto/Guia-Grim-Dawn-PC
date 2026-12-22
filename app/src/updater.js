@@ -30,6 +30,8 @@ const { pipeline } = require("stream/promises");
 const REPO = "dhiogorl-crypto/Guia-Grim-Dawn-PC";
 const API_LATEST = "https://api.github.com/repos/" + REPO + "/releases/latest";
 const CONTEUDO_URL = "https://raw.githubusercontent.com/" + REPO + "/main/conteudo/conteudo.json";
+const CONTEUDO_API_URL = "https://api.github.com/repos/" + REPO + "/contents/conteudo/conteudo.json";
+const CONTEUDO_JSDELIVR_URL = "https://cdn.jsdelivr.net/gh/" + REPO + "@main/conteudo/conteudo.json";
 const ASSET_NAME = "GuiaGrimDawn.exe";
 const UA = { "User-Agent": "GuiaGrimDawn-PC" };
 
@@ -62,15 +64,45 @@ async function fetchComTimeout(url, opts, ms) {
 }
 
 /* ---------- conteúdo ---------- */
-async function baixarConteudoRemoto() {
-  const url = CONTEUDO_URL + "?t=" + Date.now();
-  const res = await fetchComTimeout(url, { headers: UA }, 30000);
-  if (!res || !res.ok) throw new Error("conteúdo respondeu " + (res ? res.status : "sem resposta"));
-  const data = await res.json();
+function validarConteudo(data) {
   if (!data || typeof data.conteudoVersao !== "number" || !Array.isArray(data.niveis) || !Array.isArray(data.missoes)) {
     throw new Error("conteúdo remoto com formato inesperado");
   }
   return data;
+}
+/* Rota A — API do GitHub (contents): responde o arquivo em base64
+ * dentro de um envelope JSON. É a mesma API que já funciona pra
+ * conferir a release, então é a rota mais confiável nas redes em
+ * que o raw.githubusercontent.com não responde. */
+async function baixarConteudoViaApi() {
+  const res = await fetchComTimeout(CONTEUDO_API_URL, { headers: Object.assign({ Accept: "application/vnd.github+json" }, UA) }, 30000);
+  if (!res || !res.ok) throw new Error("API do GitHub respondeu " + (res ? res.status : "sem resposta"));
+  const envelope = await res.json();
+  if (!envelope || typeof envelope.content !== "string") throw new Error("API do GitHub não trouxe o arquivo");
+  const texto = Buffer.from(envelope.content.replace(/\s/g, ""), "base64").toString("utf8");
+  return validarConteudo(JSON.parse(texto));
+}
+/* Rotas B/C — HTTP direto (jsDelivr e raw): o corpo já é o JSON. */
+async function baixarConteudoViaHttp(url) {
+  const res = await fetchComTimeout(url, { headers: UA }, 30000);
+  if (!res || !res.ok) throw new Error("conteúdo respondeu " + (res ? res.status : "sem resposta"));
+  return validarConteudo(await res.json());
+}
+/* Tenta as rotas em ordem e vale a primeira que responder com um
+ * conteúdo válido. Só lança erro se TODAS falharem — e aí a
+ * mensagem junta o motivo de cada uma. */
+async function baixarConteudoRemoto() {
+  const rotas = [
+    ["api", baixarConteudoViaApi],
+    ["jsdelivr", () => baixarConteudoViaHttp(CONTEUDO_JSDELIVR_URL)],
+    ["raw", () => baixarConteudoViaHttp(CONTEUDO_URL + "?t=" + Date.now())],
+  ];
+  const erros = [];
+  for (const [nome, baixar] of rotas) {
+    try { return await baixar(); }
+    catch (e) { erros.push(nome + ": " + e.message); }
+  }
+  throw new Error("não consegui baixar o conteúdo por nenhuma rota (" + erros.join(" · ") + ")");
 }
 /* Grava de forma atômica (tmp + rename) pra nunca deixar JSON pela metade. */
 function gravarJsonAtomico(destino, obj) {
@@ -145,7 +177,7 @@ async function verifyFile(file, asset) {
 }
 
 module.exports = {
-  REPO, API_LATEST, CONTEUDO_URL, ASSET_NAME,
+  REPO, API_LATEST, CONTEUDO_URL, CONTEUDO_API_URL, CONTEUDO_JSDELIVR_URL, ASSET_NAME,
   setFetch,
   parseVersion, compareVersions,
   baixarConteudoRemoto, gravarJsonAtomico,
