@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+<title>Guia Grim Dawn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Guia Grim Dawn — Druid do Raio</h1>
+    <p class="dim" id="build-line"></p>
+    <p class="regra" id="regra"></p>
+    <div class="updatebar">
+      <span id="update-status" class="dim">Conferindo atualizações sozinho ao abrir…</span>
+      <button id="btn-verificar" type="button">Verificar atualizações</button>
+    </div>
+    <p class="versoes dim" id="versoes"></p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button id="tab-niveis" type="button" class="tab ativa" data-aba="niveis">Níveis</button>
+    <button id="tab-missoes" type="button" class="tab" data-aba="missoes">Missões</button>
+  </nav>
+
+  <section id="painel"></section>
+
+  <div id="referencia"></div>
+
+  <footer class="dim" id="rodape"></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
