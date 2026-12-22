@@ -1,6 +1,6 @@
 {
- "conteudoVersao": 8,
- "geradoEm": "2026-12-22T23:25:43.292Z",
+ "conteudoVersao": 9,
+ "geradoEm": "2026-12-22T23:42:17.328Z",
  "meta": {
   "titulo": "Druid do Raio",
   "tituloGuia": "Grim Dawn - Druida do Raio (guia leigo, do nivel 1 ao 100 e alem)",
@@ -87,69 +87,6 @@
    "corpo": "<p>Você acabou de subir pro <strong>nível 9</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Diabo do Vento +1</span><span class=\"sub\">Skill — botão de tempos em tempos · fica com 1</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Diabo do Vento +1</span><span class=\"sub\">Skill — botão de tempos em tempos · fica com 2</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Pacto de Mogdrogen +1</span><span class=\"sub\">Liga-e-esquece (aperta 1x ao entrar) · fica com 2</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
   },
   {
-   "id": "devocao-0",
-   "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Feérico (verde)",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Feérico (verde)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Feérico (a moeda verde da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 1</p>"
-  },
-  {
-   "id": "devocao-1",
-   "tipo": "Devoção",
-   "titulo": "Gavião (não é o Falcão)",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +15 de Acerto Ofensivo (OA)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
-  },
-  {
-   "id": "devocao-2",
-   "tipo": "Devoção",
-   "titulo": "Gavião (não é o Falcão)",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +8% de dano critico</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
-  },
-  {
-   "id": "devocao-3",
-   "tipo": "Devoção",
-   "titulo": "Gavião (não é o Falcão)",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Gavião (não é o Falcão)</strong>.</p><p class=\"mt dim\">O que ela te dá: +3% de OA e -10% no requisito de Agilidade das armas a distancia</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
-  },
-  {
-   "id": "devocao-4",
-   "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Primordial (azul)",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Primordial (azul)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Primordial (a moeda azul da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 1</p>"
-  },
-  {
-   "id": "devocao-5",
-   "tipo": "Devoção",
-   "titulo": "Enguia",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de ataque corpo a corpo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-6",
-   "tipo": "Devoção",
-   "titulo": "Enguia",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de projetil</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-7",
-   "tipo": "Devoção",
-   "titulo": "Enguia",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA, +6% velocidade de movimento e resistencia a perfuracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-8",
-   "tipo": "Devoção",
-   "titulo": "Raposa",
-   "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e Espirito</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
-  },
-  {
    "id": "pontos-8",
    "tipo": "Pontos do nível",
    "titulo": "Nível 10 — onde pôr os pontos",
@@ -218,55 +155,6 @@
    "titulo": "Nível 19 — onde pôr os pontos",
    "grupo": "Nível 19",
    "corpo": "<p>Você acabou de subir pro <strong>nível 19</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Diabo do Vento +1</span><span class=\"sub\">Skill — botão de tempos em tempos · fica com 4</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Diabo do Vento +1</span><span class=\"sub\">Skill — botão de tempos em tempos · fica com 5</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Pacto de Mogdrogen +1</span><span class=\"sub\">Liga-e-esquece (aperta 1x ao entrar) · fica com 4</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
-  },
-  {
-   "id": "devocao-9",
-   "tipo": "Devoção",
-   "titulo": "Raposa",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de sangramento (ignora: e bonus da estrela)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-10",
-   "tipo": "Devoção",
-   "titulo": "Raposa",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e resistencia a sangramento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-11",
-   "tipo": "Devoção",
-   "titulo": "Raposa",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: 6% do dano vira cura (roubo de vida) e regeneracao de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
-  },
-  {
-   "id": "devocao-12",
-   "tipo": "Devoção",
-   "titulo": "Kraken",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-13",
-   "tipo": "Devoção",
-   "titulo": "Kraken",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-14",
-   "tipo": "Devoção",
-   "titulo": "Kraken",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-15",
-   "tipo": "Devoção",
-   "titulo": "Kraken",
-   "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +70% de dano (todos) e velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "pontos-18",
@@ -339,69 +227,6 @@
    "corpo": "<p>Você acabou de subir pro <strong>nível 29</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Fluxo de Tempestade +1</span><span class=\"sub\">Melhoria (Golpe Primevo) · fica com 6</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Fluxo de Tempestade +1</span><span class=\"sub\">Melhoria (Golpe Primevo) · fica com 7</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Pacto de Mogdrogen +1</span><span class=\"sub\">Liga-e-esquece (aperta 1x ao entrar) · fica com 5</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
   },
   {
-   "id": "devocao-16",
-   "tipo": "Devoção",
-   "titulo": "Kraken",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +15% de dano critico e 4% de resistencia fisica</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-17",
-   "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Caos (vermelho)",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Caos (vermelho)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Caos (a moeda vermelha da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 3 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-18",
-   "tipo": "Devoção",
-   "titulo": "Carniçal",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-19",
-   "tipo": "Devoção",
-   "titulo": "Carniçal",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: +% de vida e regeneracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-20",
-   "tipo": "Devoção",
-   "titulo": "Carniçal",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico, Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-21",
-   "tipo": "Devoção",
-   "titulo": "Carniçal",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +regeneracao - libera o poder Fome Carniceira (automatico, sem botao)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
-  },
-  {
-   "id": "devocao-22",
-   "tipo": "Devoção",
-   "titulo": "Guia do Marinheiro",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-23",
-   "tipo": "Devoção",
-   "titulo": "Guia do Marinheiro",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: resistencia a congelamento e lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-24",
-   "tipo": "Devoção",
-   "titulo": "Guia do Marinheiro",
-   "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
    "id": "pontos-28",
    "tipo": "Pontos do nível",
    "titulo": "Nível 30 — onde pôr os pontos",
@@ -470,55 +295,6 @@
    "titulo": "Nível 39 — onde pôr os pontos",
    "grupo": "Nível 39",
    "corpo": "<p>Você acabou de subir pro <strong>nível 39</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Coração das Selvas +1</span><span class=\"sub\">Passiva (sem botão) · fica com 2</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Coração das Selvas +1</span><span class=\"sub\">Passiva (sem botão) · fica com 3</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Pele de Carvalho +1</span><span class=\"sub\">Passiva (sem botão) · fica com 1</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
-  },
-  {
-   "id": "devocao-25",
-   "tipo": "Devoção",
-   "titulo": "Guia do Marinheiro",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: 3% de resistencia fisica e 15% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-26",
-   "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Ascendente (roxo)",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Ascendente (roxo)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Ascendente (a moeda roxa da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 1 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-27",
-   "tipo": "Devoção",
-   "titulo": "Trono Vago",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-28",
-   "tipo": "Devoção",
-   "titulo": "Trono Vago",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-29",
-   "tipo": "Devoção",
-   "titulo": "Trono Vago",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-30",
-   "tipo": "Devoção",
-   "titulo": "Trono Vago",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa e protecao contra atordoamento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-31",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "pontos-38",
@@ -598,172 +374,11 @@
    "corpo": "<p>Você acabou de subir pro <strong>nível 49</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 41</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 42</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 43</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
   },
   {
-   "id": "devocao-32",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +35 de OA e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-33",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos) e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-34",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-35",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico e +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-36",
-   "tipo": "Devoção",
-   "titulo": "Hidra",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico, +4% de OA e resistencia a lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
-  },
-  {
-   "id": "devocao-37",
-   "tipo": "Devoção",
-   "titulo": "Viúva",
-   "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
-  },
-  {
    "id": "pontos-48",
    "tipo": "Pontos do nível",
    "titulo": "Nível 50 — onde pôr os pontos",
    "grupo": "Nível 50",
    "corpo": "<p>Você acabou de subir pro <strong>nível 50</strong> e ganhou <strong>3 pontos de skill</strong> (skill é o quadradinho da árvore da sua classe). Põe eles <strong>exatamente nesta ordem</strong>:</p><ol class=\"passos\"><li class=\"passo\"><span class=\"ordem\">1o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 44</span></li><li class=\"passo\"><span class=\"ordem\">2o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 45</span></li><li class=\"passo\"><span class=\"ordem\">3o ponto: </span><span class=\"acao\">Barra de Masteria do Xamã +1</span><span class=\"sub\">Barra de masteria (não é skill) · fica com 46</span></li></ol><p class=\"mt\"><span class=\"b\">Ponto de atributo:</span> Fisico (Physique)</p><p class=\"dim\">Atributo é o outro ponto que vem junto a cada nível: você põe em Físico, Agilidade ou Espírito. Físico = vida e defesa, por isso quase tudo vai nele.</p>"
-  },
-  {
-   "id": "devocao-38",
-   "tipo": "Devoção",
-   "titulo": "Viúva",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-39",
-   "tipo": "Devoção",
-   "titulo": "Viúva",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-40",
-   "tipo": "Devoção",
-   "titulo": "Viúva",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-41",
-   "tipo": "Devoção",
-   "titulo": "Viúva",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Bomba Arcana (-35% resistencia a raio do inimigo) - amarre no Diabo do Vento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-42",
-   "tipo": "Devoção",
-   "titulo": "Coroa de Rhowan",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: dano elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-43",
-   "tipo": "Devoção",
-   "titulo": "Coroa de Rhowan",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-44",
-   "tipo": "Devoção",
-   "titulo": "Coroa de Rhowan",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: OA e 18% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-45",
-   "tipo": "Devoção",
-   "titulo": "Coroa de Rhowan",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: % de dano elemental e de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-46",
-   "tipo": "Devoção",
-   "titulo": "Coroa de Rhowan",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Tempestade Elemental (tira 32 de resistencia elemental) - amarre no Golpe Primevo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-47",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de frio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-48",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de raio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-49",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e 15% de resistencia a caos</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-50",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +5% de dano critico e +120% de dano de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-51",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio direto e +100% de dano de raio</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-52",
-   "tipo": "Devoção",
-   "titulo": "Ultos, Pastor das Tempestades",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Mão de Ultos (critico tira 20% da resistencia elemental) - amarre no Totem Wendigo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-53",
-   "tipo": "Devoção",
-   "titulo": "Beemote (so as 2 primeiras estrelas)",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +30 de regeneracao de vida por segundo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
-  },
-  {
-   "id": "devocao-54",
-   "tipo": "Devoção",
-   "titulo": "Beemote (so as 2 primeiras estrelas)",
-   "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +300 de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "pontos-49",
@@ -1120,345 +735,345 @@
   {
    "id": "santuarios-0",
    "tipo": "Santuário",
-   "titulo": "Colina Sepulcral (caverna)",
+   "titulo": "Ponto 1",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Colina Sepulcral (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o primeiro da rota, logo no começo da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Colina Sepulcral. Entra na caverna (The Burial Cave) e vai até o fundo, no canto norte — é a mesma caverna do chefe Kyzogg.</p><p class=\"mt\"><span class=\"chip\">Restaurar (pede cristal de eter)</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 1: Encruzilhada — Feérico (verde)</p>"
+   "corpo": "<p>Encruzilhada — Feérico (verde)</p>"
   },
   {
    "id": "santuarios-1",
    "tipo": "Santuário",
-   "titulo": "Aquífero do Diabo",
+   "titulo": "Ponto 2",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Aquífero do Diabo</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Colina Sepulcral (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Devil's Crossing. Desce pro aqueduto embaixo da cidade (Aquífero do Diabo) e vai até o canto norte dele.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 2: Gavião — estrela 1 (não é o Falcão). Se não achar, usa a busca da tela de Devoção e digita Gavião.</p>"
+   "corpo": "<p>Gavião — estrela 1 (não é o Falcão). Se não achar, usa a busca da tela de Devoção e digita Gavião.</p>"
   },
   {
    "id": "santuarios-2",
    "tipo": "Santuário",
-   "titulo": "Ribanceira Nebulosa (caverna)",
+   "titulo": "Ponto 3",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Ribanceira Nebulosa (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Aquífero do Diabo, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Na Ribanceira Nebulosa, entra na caverna e procura a entrada do lado norte dela — o santuário fica logo ali.</p><p class=\"mt\"><span class=\"chip\">Limpar (matar a onda de monstros)</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 3: Gavião — estrela 2 (não é o Falcão)</p>"
+   "corpo": "<p>Gavião — estrela 2 (não é o Falcão)</p>"
   },
   {
    "id": "santuarios-3",
    "tipo": "Santuário",
-   "titulo": "Passagem Inundada",
+   "titulo": "Ponto 4",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Passagem Inundada</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Ribanceira Nebulosa (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Wightmire. Atravessa a Passagem Inundada (a passagem subterrânea perto da ponte) até a saída do canto norte.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 4: Gavião — estrela 3 (não é o Falcão)</p>"
+   "corpo": "<p>Gavião — estrela 3 (não é o Falcão)</p>"
   },
   {
    "id": "santuarios-4",
    "tipo": "Santuário",
-   "titulo": "Arredores de Burrwitch (caverna)",
+   "titulo": "Ponto 5",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Arredores de Burrwitch (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Passagem Inundada, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Arredores de Burrwitch. Entra na caverna (The Burial Cave) da área e vai até o canto leste dela.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 5: Encruzilhada — Primordial (azul)</p>"
+   "corpo": "<p>Encruzilhada — Primordial (azul)</p>"
   },
   {
    "id": "santuarios-5",
    "tipo": "Santuário",
-   "titulo": "Propriedades de Burrwitch",
+   "titulo": "Ponto 6",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Propriedades de Burrwitch</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Arredores de Burrwitch (caverna), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Propriedades de Burrwitch. Fica dentro da área das casas, perto do porão úmido (Dank Cellar).</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 6: Enguia — estrela 1</p>"
+   "corpo": "<p>Enguia — estrela 1</p>"
   },
   {
    "id": "santuarios-6",
    "tipo": "Santuário",
-   "titulo": "Laboratório do Carcereiro (Passagem Subterrânea)",
+   "titulo": "Ponto 7",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Laboratório do Carcereiro (Passagem Subterrânea)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Propriedades de Burrwitch, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Laboratório do Carcereiro. Descendo pelo Passagem Subterrânea, fica no meio do caminho entre esse portal e o portal do Passagem Subterrânea.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 7: Enguia — estrela 2</p>"
+   "corpo": "<p>Enguia — estrela 2</p>"
   },
   {
    "id": "santuarios-7",
    "tipo": "Santuário",
-   "titulo": "Pântano do Leste (Penhascos de Craig)",
+   "titulo": "Ponto 8",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Pântano do Leste (Penhascos de Craig)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Laboratório do Carcereiro (Passagem Subterrânea), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Pântano do Leste. Vai até Penhascos de Craig, no canto leste mais longe do pântano.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 8: Enguia — estrela 3</p>"
+   "corpo": "<p>Enguia — estrela 3</p>"
   },
   {
    "id": "santuarios-8",
    "tipo": "Santuário",
-   "titulo": "Templo dos Três",
+   "titulo": "Ponto 9",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Templo dos Três</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Pântano do Leste (Penhascos de Craig), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Pântano do Leste. O templo se alcança pelo caminho secreto do Pântano do Leste (missão A Senda Oculta); o santuário fica dentro do templo.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 9: Raposa — estrela 1</p>"
+   "corpo": "<p>Raposa — estrela 1</p>"
   },
   {
    "id": "santuarios-9",
    "tipo": "Santuário",
-   "titulo": "Recôncavo dos Espinhos (Sopés Arkovianos)",
+   "titulo": "Ponto 10",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Recôncavo dos Espinhos (Sopés Arkovianos)</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Templo dos Três, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Sopés Arkovianos. Entra na Recôncavo dos Espinhos e segue pela passagem do meio, lá em cima.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 10: Raposa — estrela 2</p>"
+   "corpo": "<p>Raposa — estrela 2</p>"
   },
   {
    "id": "santuarios-10",
    "tipo": "Santuário",
-   "titulo": "Costa Rochosa",
+   "titulo": "Ponto 11",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Costa Rochosa</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Recôncavo dos Espinhos (Sopés Arkovianos), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Velha Arkóvia. Fica na passagem da Costa Rochosa entre esse portal e a NPC Josephine Reddan.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 11: Raposa — estrela 3</p>"
+   "corpo": "<p>Raposa — estrela 3</p>"
   },
   {
    "id": "santuarios-11",
    "tipo": "Santuário",
-   "titulo": "Velha Arkóvia",
+   "titulo": "Ponto 12",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Velha Arkóvia</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Costa Rochosa, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Velha Arkóvia. Fica perto da entrada da Subterrâneos Arkovianos, entre os portais de Twin Falls, Velha Arkóvia e Broken Hills.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 12: Raposa — estrela 4</p>"
+   "corpo": "<p>Raposa — estrela 4</p>"
   },
   {
    "id": "santuarios-12",
    "tipo": "Santuário",
-   "titulo": "Esconderijo de Cronley",
+   "titulo": "Ponto 13",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Esconderijo de Cronley</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Velha Arkóvia, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Esconderijo de Cronley. Dentro do esconderijo, no centro da espiral do canto sudoeste.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 13: Kraken — estrela 1</p>"
+   "corpo": "<p>Kraken — estrela 1</p>"
   },
   {
    "id": "santuarios-13",
    "tipo": "Santuário",
-   "titulo": "Subterrâneos Arkovianos (andar 3)",
+   "titulo": "Ponto 14",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Subterrâneos Arkovianos (andar 3)</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Esconderijo de Cronley, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Subterrâneos Arkovianos. Desce até o 3º andar; o santuário fica no centro do mapa.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 14: Kraken — estrela 2</p>"
+   "corpo": "<p>Kraken — estrela 2</p>"
   },
   {
    "id": "santuarios-14",
    "tipo": "Santuário",
-   "titulo": "Passos do Tormento (andar 3)",
+   "titulo": "Ponto 15",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Passos do Tormento (andar 3)</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Subterrâneos Arkovianos (andar 3), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Passos do Tormento. Fica no extremo sul do 3º andar, o Misery — é masmorra de chave (Chave Esquelética).</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 15: Kraken — estrela 3</p>"
+   "corpo": "<p>Kraken — estrela 3</p>"
   },
   {
    "id": "santuarios-15",
    "tipo": "Santuário",
-   "titulo": "Planalto Árido",
+   "titulo": "Ponto 16",
    "grupo": "Ato 2",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Planalto Árido</strong>, na parte da história chamada <strong>Ato 2</strong> — é o próximo depois do santuário de Passos do Tormento (andar 3), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Broken Hills. Na Planalto Árido, o santuário fica entre os NPCs Lutra e Elsa.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 16: Kraken — estrela 4</p>"
+   "corpo": "<p>Kraken — estrela 4</p>"
   },
   {
    "id": "santuarios-16",
    "tipo": "Santuário",
-   "titulo": "Profundezas da Montanha",
+   "titulo": "Ponto 17",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Profundezas da Montanha</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Planalto Árido, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Profundezas da Montanha. Fica perto de Ikrix, o chefe aranha da caverna.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 17: Kraken — estrela 5</p>"
+   "corpo": "<p>Kraken — estrela 5</p>"
   },
   {
    "id": "santuarios-17",
    "tipo": "Santuário",
-   "titulo": "Profundezas Esquecidas",
+   "titulo": "Ponto 18",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Profundezas Esquecidas</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Profundezas da Montanha, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Profundezas Esquecidas (a entrada fica na Shaded Basin). Fica logo ao norte de Ungoliax, o chefe da área.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 18: Encruzilhada — Caos (vermelho)</p>"
+   "corpo": "<p>Encruzilhada — Caos (vermelho)</p>"
   },
   {
    "id": "santuarios-18",
    "tipo": "Santuário",
-   "titulo": "Fortaleza do Tirano",
+   "titulo": "Ponto 19",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Fortaleza do Tirano</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Profundezas Esquecidas, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Fortaleza do Tirano. Dentro da fortaleza, na construção ao norte de Rutnick, o chefe da área.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 19: Carniçal — estrela 1</p>"
+   "corpo": "<p>Carniçal — estrela 1</p>"
   },
   {
    "id": "santuarios-19",
    "tipo": "Santuário",
-   "titulo": "Fazendas Infestadas",
+   "titulo": "Ponto 20",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Fazendas Infestadas</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Fortaleza do Tirano, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Homestead. Fica entre esse portal e o portal de Rotting Croplands, perto das construções da fazenda.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 20: Carniçal — estrela 2</p>"
+   "corpo": "<p>Carniçal — estrela 2</p>"
   },
   {
    "id": "santuarios-20",
    "tipo": "Santuário",
-   "titulo": "Covil dos Perdidos",
+   "titulo": "Ponto 21",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Covil dos Perdidos</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Fazendas Infestadas, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Rotting Croplands. Entra na Royal Hive, desce pro Skittering Den e procura a parede quebrável: o Covil dos Perdidos fica atrás dela, no canto oeste do caminho.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 21: Carniçal — estrela 3</p>"
+   "corpo": "<p>Carniçal — estrela 3</p>"
   },
   {
    "id": "santuarios-21",
    "tipo": "Santuário",
-   "titulo": "Bosque Sangrento",
+   "titulo": "Ponto 22",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Bosque Sangrento</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Covil dos Perdidos, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Bosque Sangrento. Fica perto das entradas do Ashen Waste e dos NPCs Neddie, Phil e Lisandra.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 22: Carniçal — estrela 4</p>"
+   "corpo": "<p>Carniçal — estrela 4</p>"
   },
   {
    "id": "santuarios-22",
    "tipo": "Santuário",
-   "titulo": "Vilarejo de Valescuro",
+   "titulo": "Ponto 23",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Vilarejo de Valescuro</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Bosque Sangrento, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Vilarejo de Valescuro. Fica perto de Zaria, a chefe da vila.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 23: Guia do Marinheiro — estrela 1</p>"
+   "corpo": "<p>Guia do Marinheiro — estrela 1</p>"
   },
   {
    "id": "santuarios-23",
    "tipo": "Santuário",
-   "titulo": "Arredores de Porto Valbury",
+   "titulo": "Ponto 24",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Arredores de Porto Valbury</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Vilarejo de Valescuro, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Porto Valbury (a entrada fica na Conflagração, ao norte de Bosque Sangrento). O santuário fica a leste do Herald of the Stars.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 24: Guia do Marinheiro — estrela 2</p>"
+   "corpo": "<p>Guia do Marinheiro — estrela 2</p>"
   },
   {
    "id": "santuarios-24",
    "tipo": "Santuário",
-   "titulo": "Conflagração",
+   "titulo": "Ponto 25",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Conflagração</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Arredores de Porto Valbury, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Bosque Sangrento. Segue pro norte até Conflagração, a área em chamas; o santuário fica nela, no caminho da fenda pra Porto Valbury.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 25: Guia do Marinheiro — estrela 3</p>"
+   "corpo": "<p>Guia do Marinheiro — estrela 3</p>"
   },
   {
    "id": "santuarios-25",
    "tipo": "Santuário",
-   "titulo": "Vale de Asterkarn",
+   "titulo": "Ponto 26",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Vale de Asterkarn</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Conflagração, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Vale de Asterkarn. Fica no canto sudoeste do vale, perto de um baú.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 26: Guia do Marinheiro — estrela 4</p>"
+   "corpo": "<p>Guia do Marinheiro — estrela 4</p>"
   },
   {
    "id": "santuarios-26",
    "tipo": "Santuário",
-   "titulo": "Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy)",
+   "titulo": "Ponto 27",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy)</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Vale de Asterkarn, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Vale de Asterkarn. Fica no extremo leste do vale, ao lado do Avatar de Mogdrogen — só anda com a missão Rhowari Legacy.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 27: Encruzilhada — Ascendente (roxo)</p>"
+   "corpo": "<p>Encruzilhada — Ascendente (roxo)</p>"
   },
   {
    "id": "santuarios-27",
    "tipo": "Santuário",
-   "titulo": "Portões da Necrópole",
+   "titulo": "Ponto 28",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Portões da Necrópole</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Necrópole Interior. Fica entre esse portal e a entrada do Sepulcro Negro.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 28: Trono Vago — estrela 1</p>"
+   "corpo": "<p>Trono Vago — estrela 1</p>"
   },
   {
    "id": "santuarios-28",
    "tipo": "Santuário",
-   "titulo": "Sepulcro Negro",
+   "titulo": "Ponto 29",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Sepulcro Negro</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Portões da Necrópole, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Necrópole Interior. Dentro do sepulcro, perto de Plagius, o chefe, e de uma tocha solta na parede.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 29: Trono Vago — estrela 2</p>"
+   "corpo": "<p>Trono Vago — estrela 2</p>"
   },
   {
    "id": "santuarios-29",
    "tipo": "Santuário",
-   "titulo": "Bastião do Caos",
+   "titulo": "Ponto 30",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Bastião do Caos</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Sepulcro Negro, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Necrópole. A entrada da Bastion fica em Plains of Strife (fenda que pede Chave Esquelética); lá dentro, o santuário fica a sudeste de Balok'Anatu.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 30: Trono Vago — estrela 3</p>"
+   "corpo": "<p>Trono Vago — estrela 3</p>"
   },
   {
    "id": "santuarios-30",
    "tipo": "Santuário",
-   "titulo": "Tumba Perdida dos Condenados",
+   "titulo": "Ponto 31",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba Perdida dos Condenados</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Bastião do Caos, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Necrópole. Fica escondido dentro do Tomb of Archon Barthollem, em Plains of Strife: no canto sudoeste, perto de Nacrathan.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 31: Trono Vago — estrela 4</p>"
+   "corpo": "<p>Trono Vago — estrela 4</p>"
   },
   {
    "id": "santuarios-31",
    "tipo": "Santuário",
-   "titulo": "Tumba dos Vigilantes",
+   "titulo": "Ponto 32",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba dos Vigilantes</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Tumba Perdida dos Condenados, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Necrópole. A tumba fica embaixo da Necrópole (missão The Bane of Cairn); o santuário fica dentro dela, com uma tocha solta na parede logo ao norte dele.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 32: Hidra — estrela 1</p>"
+   "corpo": "<p>Hidra — estrela 1</p>"
   },
   {
    "id": "santuarios-32",
    "tipo": "Santuário",
-   "titulo": "Gloomwald",
+   "titulo": "Ponto 33",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Gloomwald</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Tumba dos Vigilantes, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Gloomwald. Fica logo ao norte do porão decrépito (Decrepit Cellar).</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 33: Hidra — estrela 2</p>"
+   "corpo": "<p>Hidra — estrela 2</p>"
   },
   {
    "id": "santuarios-33",
    "tipo": "Santuário",
-   "titulo": "Bosque Antigo",
+   "titulo": "Ponto 34",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Bosque Antigo</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Gloomwald, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Coven's Refuge. O bosque se entra pelo Ugdenbog, com Chave Esquelética; o santuário fica no centro do mapa, no alto da caverna do meio, ao sul.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 34: Hidra — estrela 3</p>"
+   "corpo": "<p>Hidra — estrela 3</p>"
   },
   {
    "id": "santuarios-34",
    "tipo": "Santuário",
-   "titulo": "Tumba de Ugdall (Ugdenbog)",
+   "titulo": "Ponto 35",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba de Ugdall (Ugdenbog)</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Bosque Antigo, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Ugdenbog. Dentro da tumba, o santuário fica perto do centro dela.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 35: Hidra — estrela 4</p>"
+   "corpo": "<p>Hidra — estrela 4</p>"
   },
   {
    "id": "santuarios-35",
    "tipo": "Santuário",
-   "titulo": "Arredores de Malmouth",
+   "titulo": "Ponto 36",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Arredores de Malmouth</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Tumba de Ugdall (Ugdenbog), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Arredores de Malmouth. Fica perto da entrada da área, na saída do Crucible of the Dead.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 36: Hidra — estrela 5</p>"
+   "corpo": "<p>Hidra — estrela 5</p>"
   },
   {
    "id": "santuarios-36",
    "tipo": "Santuário",
-   "titulo": "Colina da Coroa",
+   "titulo": "Ponto 37",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Colina da Coroa</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Arredores de Malmouth, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Colina da Coroa. Fica perto de Valaxteria, a chefe da área.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 37: Hidra — estrela 6</p>"
+   "corpo": "<p>Hidra — estrela 6</p>"
   },
   {
    "id": "santuarios-37",
    "tipo": "Santuário",
-   "titulo": "Farol Saqueado",
+   "titulo": "Ponto 38",
    "grupo": "Ato 5/6",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Farol Saqueado</strong>, na parte da história chamada <strong>Ato 5/6</strong> — é o próximo depois do santuário de Colina da Coroa, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Arredores de Malmouth. Segue em direção a Colina da Coroa até o farol saqueado; o santuário fica perto de Hinissius, o inimigo da área.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 38: Viúva — estrela 1</p>"
+   "corpo": "<p>Viúva — estrela 1</p>"
   },
   {
    "id": "santuarios-38",
    "tipo": "Santuário",
-   "titulo": "Templo de Osyr",
+   "titulo": "Ponto 39",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Templo de Osyr</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Farol Saqueado, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica no canto nordeste do Templo de Osyr, ao lado de um baú do tesouro.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 39: Viúva — estrela 2</p>"
+   "corpo": "<p>Viúva — estrela 2</p>"
   },
   {
    "id": "santuarios-39",
    "tipo": "Santuário",
-   "titulo": "Refúgio Oculto (Oásis de Korvan)",
+   "titulo": "Ponto 40",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Refúgio Oculto (Oásis de Korvan)</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Templo de Osyr, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica num pântano cercado de urnas no Oásis de Korvan, perto dos NPCs Kait e Elita.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 40: Viúva — estrela 3</p>"
+   "corpo": "<p>Viúva — estrela 3</p>"
   },
   {
    "id": "santuarios-40",
    "tipo": "Santuário",
-   "titulo": "Docas de Cairan",
+   "titulo": "Ponto 41",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Docas de Cairan</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Refúgio Oculto (Oásis de Korvan), seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica num canto escondido das Docas de Cairan, perto do Sea of Dust.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 41: Viúva — estrela 4</p>"
+   "corpo": "<p>Viúva — estrela 4</p>"
   },
   {
    "id": "santuarios-41",
    "tipo": "Santuário",
-   "titulo": "Ruínas Tomadas pela Areia",
+   "titulo": "Ponto 42",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Ruínas Tomadas pela Areia</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Docas de Cairan, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica logo perto da entrada das Ruínas Tomadas pela Areia.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 42: Viúva — estrela 5</p>"
+   "corpo": "<p>Viúva — estrela 5</p>"
   },
   {
    "id": "santuarios-42",
    "tipo": "Santuário",
-   "titulo": "Santuário de Horran",
+   "titulo": "Ponto 43",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Santuário de Horran</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Ruínas Tomadas pela Areia, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica no canto noroeste do Santuário de Horran.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 43: Coroa de Rhowan — estrela 1</p>"
+   "corpo": "<p>Coroa de Rhowan — estrela 1</p>"
   },
   {
    "id": "santuarios-43",
    "tipo": "Santuário",
-   "titulo": "Ruínas de Abyd",
+   "titulo": "Ponto 44",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Ruínas de Abyd</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Santuário de Horran, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica no canto leste mais longe das Ruínas de Abyd, perto do Temple of Ateph.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 44: Coroa de Rhowan — estrela 2</p>"
+   "corpo": "<p>Coroa de Rhowan — estrela 2</p>"
   },
   {
    "id": "santuarios-44",
    "tipo": "Santuário",
-   "titulo": "Tumba de Nephos",
+   "titulo": "Ponto 45",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba de Nephos</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Ruínas de Abyd, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica entre a entrada que vem do Valley of the Chosen e a barreira mágica (Sorcerous Barrier) da Tumba de Nephos.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 45: Coroa de Rhowan — estrela 3</p>"
+   "corpo": "<p>Coroa de Rhowan — estrela 3</p>"
   },
   {
    "id": "santuarios-45",
    "tipo": "Santuário",
-   "titulo": "Pináculo Voltado para o Sol",
+   "titulo": "Ponto 46",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Pináculo Voltado para o Sol</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Tumba de Nephos, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica perto da estátua misteriosa da Pináculo Voltado para o Sol, a sudeste de Azaleon, o chefe da área.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 46: Coroa de Rhowan — estrela 4</p>"
+   "corpo": "<p>Coroa de Rhowan — estrela 4</p>"
   },
   {
    "id": "santuarios-46",
    "tipo": "Santuário",
-   "titulo": "Tumba do Sol Feérico",
+   "titulo": "Ponto 47",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba do Sol Feérico</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Pináculo Voltado para o Sol, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica perto da entrada noroeste da Tumba do Sol Feérico.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 47: Coroa de Rhowan — estrela 5</p>"
+   "corpo": "<p>Coroa de Rhowan — estrela 5</p>"
   },
   {
    "id": "santuarios-47",
    "tipo": "Santuário",
-   "titulo": "Tumba do Herege",
+   "titulo": "Ponto 48",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Tumba do Herege</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Tumba do Sol Feérico, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Fica no canto leste da Tumba do Herege — masmorra de chave (Chave Esquelética), com entrada pelo Korvan Sands.</p><p class=\"mt\"><span class=\"chip\">Limpar</span></p><p class=\"mt\">Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 48: Ultos — estrela 1</p>"
+   "corpo": "<p>Ultos — estrela 1</p>"
   },
   {
    "id": "santuarios-48",
    "tipo": "Santuário",
-   "titulo": "Reino Despedaçado (sala do tesouro)",
+   "titulo": "Ponto 49",
    "grupo": "Deuses Esquecidos",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Reino Despedaçado (sala do tesouro)</strong>, na parte da história chamada <strong>Deuses Esquecidos</strong> — é o próximo depois do santuário de Tumba do Herege, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> É o santuário da sala do tesouro do Reino Despedaçado (Splendors of the Reino Despedaçado), no canto sudeste dela.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto 49: Ultos — estrela 2</p>"
+   "corpo": "<p>Ultos — estrela 2</p>"
   },
   {
    "id": "endgame-0",

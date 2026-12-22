@@ -5,8 +5,9 @@
  * "Onde fica:" e "Ponto deste santuário:") e data/guia.ts (seção BASICO). Os textos dos corpos
  * replicam, frase por frase, os componentes do App.tsx do Space
  * (PontosBody, DevocaoBody, SantuarioBody, FaseBody, endgame e
- * ReferenceSections), com uma adaptação: na estrutura de duas abas,
- * a Devoção mora na aba Níveis, e o texto do santuário aponta pra lá.
+ * ReferenceSections). Estrutura de duas abas: a aba Níveis tem SÓ os
+ * pontos por nível (+ fases de equipamento); os pontos de devoção
+ * moram na aba Missões, dentro do item de cada santuário ("Ponto N").
  *
  * Uso: node gerar-conteudo.js [--versao N] [--extra-aviso "texto"]
  * Saída: ../conteudo/conteudo.json
@@ -65,7 +66,9 @@ function extrairObjetoBalanceado(tsPath, nome) {
   if (fim < 0) throw new Error("objeto " + nome + " sem fechamento em " + tsPath);
   return new Function("return (" + src.slice(abre, fim + 1) + ")")();
 }
-const COMO_CHEGAR = extrairObjeto(path.join(SPACE_DATA, "locais.ts"), "COMO_CHEGAR");
+/* COMO_CHEGAR ("Onde fica") saiu de locais.ts e do conteúdo: desde o
+ * formato enxuto do santuário (só a linha do ponto), nada mais usa as
+ * direções — nem aqui, nem no Space. */
 const PONTO_DO_SANTUARIO = extrairObjetoBalanceado(path.join(SPACE_DATA, "locais.ts"), "PONTO_DO_SANTUARIO");
 const BASICO = extrairBasico(path.join(SPACE_DATA, "guia.ts"));
 
@@ -144,22 +147,15 @@ function corpoDevocao(p) {
   if (af.length) h += `<p class="sub mt">Afinidade (a "moeda" que destrava as próximas constelações) ao fechar esta: ${af.map(([k, v]) => esc(afinidadeLabel(k, v))).join(" · ")}</p>`;
   return h;
 }
-function corpoSantuario(s, anterior) {
-  const restaurar = s.tipo.startsWith("Restaurar");
-  const como = COMO_CHEGAR[s.ordem];
+/* Santuário enxuto (pedido do usuário, 22/12/2026): o item é só o
+ * título "Ponto N" e UMA linha no corpo — onde vai o ponto de devoção
+ * daquele santuário. Sem nome do lugar, sem "Onde fica", sem explicação:
+ * ele abre o mapa do jogo e acha. A linha vem de PONTO_DO_SANTUARIO
+ * (locais.ts), sem o prefixo "Ponto N:", que agora é o título. */
+function corpoSantuario(s) {
   const ponto = PONTO_DO_SANTUARIO[s.ordem];
-  let h = `<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>${esc(s.lugar)}</strong>, na parte da história chamada <strong>${esc(s.ato)}</strong>` +
-    (anterior
-      ? ` — é o próximo depois do santuário de ${esc(anterior.lugar)}, seguindo as missões da campanha`
-      : ` — é o primeiro da rota, logo no começo da campanha`) + `.</p>`;
-  if (como) h += `<p class="mt"><strong>Onde fica:</strong> ${esc(como)}</p>`;
-  h += `<p class="mt"><span class="chip">${esc(s.tipo)}</span></p>` +
-    `<p class="mt">${restaurar
-      ? "Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela."
-      : "Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta."}</p>` +
-    `<p class="mt"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p>`;
-  if (ponto) h += `<p class="mt">${esc(ponto)}</p>`;
-  return h;
+  const linha = ponto ? ponto.replace(/^Ponto \d+:\s*/, "") : "";
+  return `<p>${esc(linha)}</p>`;
 }
 function corpoFase(f) {
   const campos = [
@@ -200,15 +196,13 @@ guia.equipamento_por_fase.forEach((f, i) => {
     item: { id: `equipamento-${i}`, tipo: KIND_LABEL.equipamento, titulo: f.fase, grupo: `Nível ${a.group}`, corpo: corpoFase(f) },
   });
 });
-guia.devocao.ordem.forEach((p, i) => {
-  const totalSant = guia.santuarios.rota_normal_em_ordem.length;
-  const primary = p.numero <= totalSant ? shrinePrimary(p.numero) + 0.001 : 50.5 + p.numero * 0.002 + 0.001;
-  const grupoNum = p.numero <= 38 ? shrineAnchor(p.numero) : 50;
-  brutos.push({
-    id: `devocao-${i}`, kind: "devocao", index: i, primary, secondary: 3, seq: seq++, grupoNum,
-    item: { id: `devocao-${i}`, tipo: KIND_LABEL.devocao, titulo: rotuloConstelacao(p), grupo: `Nível ${grupoNum}`, corpo: corpoDevocao(p) },
-  });
-});
+/* Devoção FORA da aba Níveis (esclarecimento do usuário, 22/12/2026):
+ * "eu quero os pontos por nível como estava e os pontos de devoção na
+ * aba do lado". Os 55 itens de devoção NÃO entram mais nesta lista —
+ * onde gastar cada ponto de devoção fica só na aba Missões, dentro do
+ * item de cada santuário ("Ponto N"). A lista de níveis fica com os
+ * pontos por nível (99) + as fases de equipamento (4) = 103 itens.
+ * Os ids dos itens que ficam (pontos-*, equipamento-*) não mudam. */
 const niveis = brutos
   .slice()
   .sort((a, b) => a.primary - b.primary || a.secondary - b.secondary || a.seq - b.seq)
@@ -216,8 +210,7 @@ const niveis = brutos
 
 const missoes = [];
 guia.santuarios.rota_normal_em_ordem.forEach((s, i) => {
-  const anterior = i > 0 ? guia.santuarios.rota_normal_em_ordem[i - 1] : undefined;
-  missoes.push({ id: `santuarios-${i}`, tipo: KIND_LABEL.santuarios, titulo: s.lugar, grupo: s.ato, corpo: corpoSantuario(s, anterior) });
+  missoes.push({ id: `santuarios-${i}`, tipo: KIND_LABEL.santuarios, titulo: `Ponto ${s.ordem}`, grupo: s.ato, corpo: corpoSantuario(s) });
 });
 guia.endgame.escada_de_conteudo.forEach((d, i) => {
   missoes.push({ id: `endgame-${i}`, tipo: KIND_LABEL.endgame, titulo: degrauTitulo(d), grupo: "Endgame — depois do nível 100", corpo: corpoEndgame(d, i) });
@@ -282,5 +275,4 @@ const out = path.join(__dirname, "..", "conteudo", "conteudo.json");
 fs.writeFileSync(out, JSON.stringify(conteudo, null, 1));
 console.log("conteudo.json v" + VERSAO + ": niveis=" + niveis.length + " missoes=" + missoes.length +
   " (santuarios=" + guia.santuarios.rota_normal_em_ordem.length + ", endgame=" + guia.endgame.escada_de_conteudo.length + ")" +
-  " comOndeFica=" + Object.keys(COMO_CHEGAR).length +
   " comPonto=" + Object.keys(PONTO_DO_SANTUARIO).length + " -> " + out);
