@@ -33,6 +33,14 @@ const CONTEUDO_URL = "https://raw.githubusercontent.com/" + REPO + "/main/conteu
 const ASSET_NAME = "GuiaGrimDawn.exe";
 const UA = { "User-Agent": "GuiaGrimDawn-PC" };
 
+/* Transporte de rede: por padrão o fetch global. No Electron, o
+ * main injeta o net.fetch (pilha do Chromium), que respeita o proxy
+ * do sistema — o fetch puro do Node ignora proxy e falharia em
+ * redes com proxy obrigatório. Nos testes em Node puro, vale o
+ * fetch global. */
+let _fetch = function (url, opts) { return fetch(url, opts); };
+function setFetch(fn) { if (typeof fn === "function") _fetch = fn; }
+
 function parseVersion(v) {
   const m = String(v || "").trim().replace(/^v/i, "").match(/^(\d+)\.(\d+)\.(\d+)/);
   return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null;
@@ -49,7 +57,7 @@ async function fetchComTimeout(url, opts, ms) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), ms || 30000);
   try {
-    return await fetch(url, Object.assign({}, opts || {}, { signal: ctrl.signal }));
+    return await _fetch(url, Object.assign({}, opts || {}, { signal: ctrl.signal }));
   } finally { clearTimeout(t); }
 }
 
@@ -138,6 +146,7 @@ async function verifyFile(file, asset) {
 
 module.exports = {
   REPO, API_LATEST, CONTEUDO_URL, ASSET_NAME,
+  setFetch,
   parseVersion, compareVersions,
   baixarConteudoRemoto, gravarJsonAtomico,
   checkLatestRelease, downloadTo, verifyFile, sha256File,

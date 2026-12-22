@@ -4,3 +4,5 @@ build/
 app/conteudo-bundle.json
 *.log
 testes/*.exe
+testes/GuiaGrimDawn-*
+testes/staging/

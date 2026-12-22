@@ -29,8 +29,11 @@ function argVal(nome) {
 const MODO_AJUDANTE = argv.includes("--aplicar-update");
 const MODO_TESTE = argv.includes("--auto-teste");
 
-const { app, BrowserWindow, ipcMain } = require("electron");
+const { app, BrowserWindow, ipcMain, net } = require("electron");
 app.disableHardwareAcceleration();
+/* Rede pela pilha do Chromium (net.fetch): respeita o proxy do
+ * sistema, igual ao navegador. O fetch puro do Node ignoraria. */
+updater.setFetch((url, opts) => net.fetch(url, opts));
 /* Gancho de teste (VM Linux/Wine rodando como root): com a variável
  * GUIA_TESTE_SEM_SANDBOX=1, desliga o sandbox do Chromium. A variável
  * é herdada pelos processos filhos (ajudante e relançamento), então o
@@ -227,7 +230,14 @@ async function autoTeste() {
   if (fase.etapa === "aguardando-update") {
     const rc = await verificarConteudo().catch((e) => { logTeste("conteúdo: " + e.message); return { atualizou: false }; });
     logTeste("conteúdo: " + JSON.stringify(rc) + " → ativo=" + ESTADO.conteudo.conteudoVersao);
-    const rel = await updater.checkLatestRelease();
+    let rel = null;
+    try { rel = await updater.checkLatestRelease(); }
+    catch (e) {
+      fs.writeFileSync(CAMINHO_RESULTADO, JSON.stringify({ ok: false, motivo: "erro lendo a release: " + e.message, app: app.getVersion() }, null, 1));
+      logTeste("FIM erro na release: " + e.message);
+      app.quit();
+      return;
+    }
     const cmp = updater.compareVersions(rel.version, app.getVersion());
     logTeste("release mais nova: " + rel.version + " (atual " + app.getVersion() + ", cmp=" + cmp + ")");
     if (!cmp || cmp <= 0) {
@@ -243,7 +253,12 @@ async function autoTeste() {
       esperadaVersaoConteudo: ESTADO.conteudo.conteudoVersao,
     }, null, 1));
     logTeste("aplicando update de código pra " + rel.version);
-    await aplicarUpdateCodigo(rel); // lança o ajudante e fecha o app
+    try { await aplicarUpdateCodigo(rel); } // lança o ajudante e fecha o app
+    catch (e) {
+      fs.writeFileSync(CAMINHO_RESULTADO, JSON.stringify({ ok: false, motivo: "erro aplicando o update: " + e.message, app: app.getVersion() }, null, 1));
+      logTeste("FIM erro aplicando: " + e.message);
+      app.quit();
+    }
     return;
   }
   if (fase.etapa === "conferir") {
@@ -325,7 +340,10 @@ if (MODO_AJUDANTE) {
           JSON.stringify({ versao: app.getVersion(), pid: process.pid, em: new Date().toISOString() }, null, 1));
       } catch {}
       montarEstado();
-      if (MODO_TESTE) { await autoTeste(); return; }
+      if (MODO_TESTE) {
+        await autoTeste().catch((e) => { logTeste("erro fatal no auto-teste: " + e.message); app.quit(); });
+        return;
+      }
       /* resíduo de uma troca já concluída: o exe baixado não precisa ficar */
       try { fs.rmSync(CAMINHO_EXE_NOVO, { force: true }); } catch {}
       registrarIpc();
