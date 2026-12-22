@@ -2,7 +2,7 @@
 /* Gera o conteudo.json do Guia Grim Dawn PC a partir das MESMAS fontes
  * do Space (guia-grim-dawn-missoes): guia.json (idêntico ao de
  * ~/workspace/grim-dawn-guia/guia.json), data/locais.ts (linhas
- * "Onde fica:") e data/guia.ts (seção BASICO). Os textos dos corpos
+ * "Onde fica:" e "Ponto deste santuário:") e data/guia.ts (seção BASICO). Os textos dos corpos
  * replicam, frase por frase, os componentes do App.tsx do Space
  * (PontosBody, DevocaoBody, SantuarioBody, FaseBody, endgame e
  * ReferenceSections), com uma adaptação: na estrutura de duas abas,
@@ -43,7 +43,30 @@ function extrairBasico(tsPath) {
   const texto = src.slice(abre, fecha + 1);
   return new Function("return (" + texto + ")")();
 }
+/* extrai um objeto `export const NOME = { ... }` casando as chaves
+ * (serve pros objetos que NÃO são o último do arquivo, onde o truque
+ * do lastIndexOf de extrairObjeto não vale) */
+function extrairObjetoBalanceado(tsPath, nome) {
+  const src = fs.readFileSync(tsPath, "utf8");
+  const marca = src.indexOf(nome);
+  if (marca < 0) throw new Error("não achei " + nome + " em " + tsPath);
+  const abre = src.indexOf("{", marca);
+  let prof = 0, emStr = false, esc = false, fim = -1;
+  for (let i = abre; i < src.length; i++) {
+    const ch = src[i];
+    if (emStr) {
+      if (esc) esc = false;
+      else if (ch === "\\") esc = true;
+      else if (ch === '"') emStr = false;
+    } else if (ch === '"') emStr = true;
+    else if (ch === "{") prof++;
+    else if (ch === "}") { prof--; if (prof === 0) { fim = i; break; } }
+  }
+  if (fim < 0) throw new Error("objeto " + nome + " sem fechamento em " + tsPath);
+  return new Function("return (" + src.slice(abre, fim + 1) + ")")();
+}
 const COMO_CHEGAR = extrairObjeto(path.join(SPACE_DATA, "locais.ts"), "COMO_CHEGAR");
+const PONTO_DO_SANTUARIO = extrairObjetoBalanceado(path.join(SPACE_DATA, "locais.ts"), "PONTO_DO_SANTUARIO");
 const BASICO = extrairBasico(path.join(SPACE_DATA, "guia.ts"));
 
 /* --- utilidades (portadas do App.tsx/timeline.ts do Space) --- */
@@ -103,6 +126,7 @@ function corpoDevocao(p) {
 function corpoSantuario(s, anterior) {
   const restaurar = s.tipo.startsWith("Restaurar");
   const como = COMO_CHEGAR[s.ordem];
+  const ponto = PONTO_DO_SANTUARIO[s.ordem];
   let h = `<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>${esc(s.lugar)}</strong>, na parte da história chamada <strong>${esc(s.ato)}</strong>` +
     (anterior
       ? ` — é o próximo depois do santuário de ${esc(anterior.lugar)}, seguindo as missões da campanha`
@@ -113,6 +137,7 @@ function corpoSantuario(s, anterior) {
       ? "Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela."
       : "Limpar quer dizer: aperta no altar e mata a onda de monstros que aparece em volta."}</p>` +
     `<p class="mt"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p>`;
+  if (ponto) h += `<p class="mt">${esc(ponto)}</p>`;
   return h;
 }
 function corpoFase(f) {
@@ -224,4 +249,5 @@ const out = path.join(__dirname, "..", "conteudo", "conteudo.json");
 fs.writeFileSync(out, JSON.stringify(conteudo, null, 1));
 console.log("conteudo.json v" + VERSAO + ": niveis=" + niveis.length + " missoes=" + missoes.length +
   " (santuarios=" + guia.santuarios.rota_normal_em_ordem.length + ", endgame=" + guia.endgame.escada_de_conteudo.length + ")" +
-  " comOndeFica=" + Object.keys(COMO_CHEGAR).length + " -> " + out);
+  " comOndeFica=" + Object.keys(COMO_CHEGAR).length +
+  " comPonto=" + Object.keys(PONTO_DO_SANTUARIO).length + " -> " + out);
