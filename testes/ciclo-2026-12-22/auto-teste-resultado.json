@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "versaoApp": "1.1.0",
+ "esperadaVersaoApp": "1.1.0",
+ "versaoConteudo": 2,
+ "esperadaVersaoConteudo": 2,
+ "feitosNiveis": 2,
+ "feitosMissoes": 3,
+ "exeRodando": "/home/hatch/workspace/ciclo-teste/programa/GuiaGrimDawn.exe"
+}
