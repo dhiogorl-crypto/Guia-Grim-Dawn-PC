@@ -31,6 +31,12 @@ const MODO_TESTE = argv.includes("--auto-teste");
 
 const { app, BrowserWindow, ipcMain } = require("electron");
 app.disableHardwareAcceleration();
+/* Gancho de teste (VM Linux/Wine rodando como root): com a variável
+ * GUIA_TESTE_SEM_SANDBOX=1, desliga o sandbox do Chromium. A variável
+ * é herdada pelos processos filhos (ajudante e relançamento), então o
+ * ciclo de update inteiro roda igual. No Windows do usuário, sem a
+ * variável, nada muda. */
+if (process.env.GUIA_TESTE_SEM_SANDBOX) app.commandLine.appendSwitch("no-sandbox");
 
 /* ---------- pasta de dados ---------- */
 const userdataArg = argVal("--userdata");

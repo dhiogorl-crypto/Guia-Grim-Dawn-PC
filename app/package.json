@@ -1,1 +1,46 @@
-{"author":"Dhiogo Rezende","build":{"appId":"br.dhiogo.guiagrimdawn","artifactName":"GuiaGrimDawn.exe","directories":{"output":"../build"},"files":["src/**","ui/**","conteudo-bundle.json","package.json"],"portable":{"artifactName":"GuiaGrimDawn.exe"},"productName":"GuiaGrimDawn","win":{"signAndEditExecutable":false,"target":[{"arch":["x64"],"target":"portable"}]}},"description":"Guia Grim Dawn — Druid do Raio: níveis e missões, com atualização automática.","devDependencies":{"electron":"^35.7.5","electron-builder":"^26.0.12"},"license":"UNLICENSED","main":"src/main.js","name":"guia-grim-dawn-pc","private":true,"productName":"GuiaGrimDawn","scripts":{"dist":"electron-builder --win portable","start":"electron ."},"version":"1.0.0"}
+{
+  "author": "Dhiogo Rezende",
+  "build": {
+    "appId": "br.dhiogo.guiagrimdawn",
+    "artifactName": "GuiaGrimDawn.exe",
+    "directories": {
+      "output": "../build"
+    },
+    "files": [
+      "src/**",
+      "ui/**",
+      "conteudo-bundle.json",
+      "package.json"
+    ],
+    "portable": {
+      "artifactName": "GuiaGrimDawn.exe"
+    },
+    "productName": "GuiaGrimDawn",
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "arch": [
+            "x64"
+          ],
+          "target": "portable"
+        }
+      ]
+    }
+  },
+  "description": "Guia Grim Dawn — Druid do Raio: níveis e missões, com atualização automática.",
+  "devDependencies": {
+    "electron": "^35.7.5",
+    "electron-builder": "^26.0.12"
+  },
+  "license": "UNLICENSED",
+  "main": "src/main.js",
+  "name": "guia-grim-dawn-pc",
+  "private": true,
+  "productName": "GuiaGrimDawn",
+  "scripts": {
+    "dist": "electron-builder --win portable",
+    "start": "electron ."
+  },
+  "version": "1.1.0"
+}

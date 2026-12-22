@@ -3,3 +3,4 @@ app/node_modules/
 build/
 app/conteudo-bundle.json
 *.log
+testes/*.exe

@@ -1,6 +1,6 @@
 {
- "conteudoVersao": 1,
- "geradoEm": "2026-12-22T16:48:48.495Z",
+ "conteudoVersao": 2,
+ "geradoEm": "2026-12-22T17:00:59.572Z",
  "meta": {
   "titulo": "Druid do Raio",
   "tituloGuia": "Grim Dawn - Druid do Raio (guia leigo, do nivel 1 ao 100 e alem)",
@@ -1542,14 +1542,6 @@
     "texto": "Sua ficha tem resistências (fogo, frio, raio etc.). O teto é 80%. Abaixo disso, no fim do jogo, você morre rápido. Toda peça que cair, a primeira pergunta é: \"ajuda minhas resistências?\""
    },
    {
-    "termo": "Como o raio entra no dano",
-    "texto": "O Primal Strike bate com o dano da arma + o dano de raio dele. Então raio entra de 3 jeitos: (1) arma com dano de raio escrito; (2) peças com +% de dano de raio (isso multiplica tudo); (3) o componente Cracked Lodestone na arma (converte parte do dano físico em raio e soma mais raio). Sem arma de raio, não há build de raio."
-   },
-   {
-    "termo": "Número verde não é verdade",
-    "texto": "Quando você compara um item, verde só diz que aquele número subiu. Uma arma de fogo pode mostrar DPS verde e ser pior pra você, porque seu dano é raio. A ordem de confiança é: tipo de dano (raio) → % de dano de raio → velocidade de ataque → só então o número do DPS."
-   },
-   {
     "termo": "Errou um ponto?",
     "texto": "Skill e devoção dá pra desfazer pagando pouco, no NPC Spirit Guide (nas cidades). A classe escolhida nunca muda — por isso siga a ordem."
    }
@@ -1645,7 +1637,8 @@
    "Pontos de SKILL e de DEVOCAO da pra desfazer pagando pouco (NPC Spirit Guide nas cidades; devocao desfaz no mesmo NPC). Ponto de BARRA DE MASTERIA tambem da pra tirar no Spirit Guide, mas a CLASSE escolhida (Shaman/Arcanist) NUNCA muda. Por isso a segunda classe so e escolhida no nivel 10, com calma.",
    "Pontos de ATRIBUTO nao da pra mover jogando normal - so com a pocao Tonic of Reshaping (recompensa das expansoes). Por isso a regra e: Fisico quase sempre.",
    "Alem dos 237 pontos de nivel, existem alguns pontos de skill e de atributo extras em missoes (ex.: The Hidden Path e Kasparov). Trate como bonus: gaste no fim, completando o que faltar da lista final (sugestao: Mirror of Ereoctes ate 5, Inner Focus ate 12, Oak Skin ate 8, Maelstrom ate 10).",
-   "Energia: Primal Strike sem espera gasta energia sem parar. Mogdrogen's Pact, Inner Focus e componentes de energia dao conta; carregue pocoes de energia no comeco."
+   "Energia: Primal Strike sem espera gasta energia sem parar. Mogdrogen's Pact, Inner Focus e componentes de energia dao conta; carregue pocoes de energia no comeco.",
+   "Atualização de conteúdo nº 2: este aviso chegou sozinho no teu programa, pela atualização automática — tu não baixou nada."
   ]
  }
 }
