@@ -240,6 +240,18 @@ notas.push({ rotulo: "Ajuste opcional", texto: guia.endgame.ajuste_minimo_opcion
 const avisos = guia.avisos.slice();
 if (EXTRA_AVISO) avisos.push(EXTRA_AVISO);
 
+/* Regra do ponto extra de missão: no guia.json ela só vive em
+ * avisos (recolhido no fim da página) e ele se assustou ao ganhar
+ * um ponto fora da ordem. Sem release de exe, o cartão persistente
+ * que o conteúdo controla é o de regra no topo (meta.regra, acima
+ * das abas, visível ao abrir) — o texto entra ali, junto da regra
+ * de ouro. Contagens, ordem e ids dos itens não mudam. */
+const REGRA_PONTO_EXTRA =
+  "Ponto extra de missão (passiva ou atributo): deixa parado e não marca nada aqui. " +
+  "Segue só os pontos de nível, na ordem. No fim (nível 100), gasta os extras de passiva nesta ordem: " +
+  "Espelho de Ereoctes até 5, Concentração Interior até 12, Pele de Carvalho até 8, Turbilhão até 10. " +
+  "Extra de atributo: Físico (ou o que faltar pra equipar).";
+
 const conteudo = {
   conteudoVersao: VERSAO,
   geradoEm: new Date().toISOString(),
@@ -247,7 +259,7 @@ const conteudo = {
     titulo: "Druid do Raio",
     tituloGuia: guia.meta.titulo,
     build: guia.meta.build,
-    regra: guia.meta.regra_de_ouro,
+    regra: guia.meta.regra_de_ouro + " " + REGRA_PONTO_EXTRA,
     versaoJogo: guia.meta.versao_do_jogo,
   },
   niveis,
