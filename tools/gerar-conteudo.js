@@ -74,6 +74,21 @@ function esc(s) {
   return String(s == null ? "" : s)
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
+/* Cor de cada afinidade no painel Afinidades do jogo — exibida entre
+ * parênteses junto do nome nas listagens ("Feérico (verde) 13"), pro
+ * leigo saber qual bolinha colorida é qual. As chaves do guia.json
+ * NÃO mudam; a cor entra só na renderização, igual ao App.tsx. */
+const AFINIDADE_COR = {
+  "Feérico": "verde",
+  "Caos": "vermelho",
+  "Ascendente": "roxo",
+  "Ordem": "amarelo",
+  "Primordial": "azul",
+};
+function afinidadeLabel(k, v) {
+  const cor = AFINIDADE_COR[k];
+  return cor ? `${k} (${cor}) ${v}` : `${k} ${v}`;
+}
 function tipoLabel(tipo) {
   if (tipo === "barra") return "Barra de masteria (não é skill)";
   if (tipo.startsWith("melhoria")) return "Melhoria (" + tipo.replace("melhoria do ", "") + ")";
@@ -120,7 +135,7 @@ function corpoDevocao(p) {
   let h = `<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p>` +
     `<p class="mt">Abre a Devoção e pega a <strong>estrela ${p.estrela}</strong> da constelação <strong>${esc(p.constelacao)}</strong>.</p>` +
     `<p class="mt dim">O que ela te dá: ${esc(p.efeito)}</p>`;
-  if (af.length) h += `<p class="sub mt">Afinidade (a "moeda" que destrava as próximas constelações) ao fechar esta: ${af.map(([k, v]) => esc(k) + " " + v).join(" · ")}</p>`;
+  if (af.length) h += `<p class="sub mt">Afinidade (a "moeda" que destrava as próximas constelações) ao fechar esta: ${af.map(([k, v]) => esc(afinidadeLabel(k, v))).join(" · ")}</p>`;
   return h;
 }
 function corpoSantuario(s, anterior) {
@@ -214,7 +229,7 @@ if (exemplo && corteExc !== -1) {
 notas.push({ rotulo: "Devoção — poderes amarrados", lista: guia.devocao.poderes_amarrados });
 notas.push({
   rotulo: "Afinidade final da devoção",
-  texto: Object.entries(guia.devocao.afinidade_final).filter(([, v]) => v > 0).map(([k, v]) => `${k} ${v}`).join(" · "),
+  texto: Object.entries(guia.devocao.afinidade_final).filter(([, v]) => v > 0).map(([k, v]) => afinidadeLabel(k, v)).join(" · "),
 });
 notas.push({ rotulo: "Equipamento final (endgame)", texto: guia.endgame.gear_final_alvo });
 notas.push({ rotulo: "Metas do endgame", lista: guia.endgame.metas });

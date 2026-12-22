@@ -1,6 +1,6 @@
 {
- "conteudoVersao": 4,
- "geradoEm": "2026-12-22T22:25:43.945Z",
+ "conteudoVersao": 5,
+ "geradoEm": "2026-12-22T22:37:49.821Z",
  "meta": {
   "titulo": "Druid do Raio",
   "tituloGuia": "Grim Dawn - Druida do Raio (guia leigo, do nivel 1 ao 100 e alem)",
@@ -89,65 +89,65 @@
   {
    "id": "devocao-0",
    "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Feérico",
+   "titulo": "Encruzilhada - estrela Feérico (verde)",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Feérico</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Feérico (a moeda verde da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 1</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Feérico (verde)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Feérico (a moeda verde da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 1</p>"
   },
   {
    "id": "devocao-1",
    "tipo": "Devoção",
    "titulo": "Gavião",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +15 de Acerto Ofensivo (OA)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +15 de Acerto Ofensivo (OA)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-2",
    "tipo": "Devoção",
    "titulo": "Gavião",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +8% de dano critico</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +8% de dano critico</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-3",
    "tipo": "Devoção",
    "titulo": "Gavião",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +3% de OA e -10% no requisito de Agilidade das armas a distancia</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Gavião</strong>.</p><p class=\"mt dim\">O que ela te dá: +3% de OA e -10% no requisito de Agilidade das armas a distancia</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4</p>"
   },
   {
    "id": "devocao-4",
    "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Primordial",
+   "titulo": "Encruzilhada - estrela Primordial (azul)",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Primordial</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Primordial (a moeda azul da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4 · Primordial 1</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Primordial (azul)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Primordial (a moeda azul da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 1</p>"
   },
   {
    "id": "devocao-5",
    "tipo": "Devoção",
    "titulo": "Enguia",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de ataque corpo a corpo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de ataque corpo a corpo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-6",
    "tipo": "Devoção",
    "titulo": "Enguia",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de projetil</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA e chance de desviar de projetil</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-7",
    "tipo": "Devoção",
    "titulo": "Enguia",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA, +6% velocidade de movimento e resistencia a perfuracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 4 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Enguia</strong>.</p><p class=\"mt dim\">O que ela te dá: DA, +6% velocidade de movimento e resistencia a perfuracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 4 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-8",
    "tipo": "Devoção",
    "titulo": "Raposa",
    "grupo": "Nível 9",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e Espirito</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 9 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e Espirito</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
   },
   {
    "id": "pontos-8",
@@ -224,49 +224,49 @@
    "tipo": "Devoção",
    "titulo": "Raposa",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de sangramento (ignora: e bonus da estrela)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 9 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de sangramento (ignora: e bonus da estrela)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-10",
    "tipo": "Devoção",
    "titulo": "Raposa",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e resistencia a sangramento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 9 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: Agilidade e resistencia a sangramento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-11",
    "tipo": "Devoção",
    "titulo": "Raposa",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: 6% do dano vira cura (roubo de vida) e regeneracao de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico 9 · Primordial 6</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Raposa</strong>.</p><p class=\"mt dim\">O que ela te dá: 6% do dano vira cura (roubo de vida) e regeneracao de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Feérico (verde) 9 · Primordial (azul) 6</p>"
   },
   {
    "id": "devocao-12",
    "tipo": "Devoção",
    "titulo": "Kraken",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 2 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-13",
    "tipo": "Devoção",
    "titulo": "Kraken",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 2 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-14",
    "tipo": "Devoção",
    "titulo": "Kraken",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 2 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e +13% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-15",
    "tipo": "Devoção",
    "titulo": "Kraken",
    "grupo": "Nível 19",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +70% de dano (todos) e velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 2 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +70% de dano (todos) e velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "pontos-18",
@@ -343,63 +343,63 @@
    "tipo": "Devoção",
    "titulo": "Kraken",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +15% de dano critico e 4% de resistencia fisica</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 2 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Kraken</strong>.</p><p class=\"mt dim\">O que ela te dá: +15% de dano critico e 4% de resistencia fisica</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 2 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-17",
    "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Caos",
+   "titulo": "Encruzilhada - estrela Caos (vermelho)",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Caos</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Caos (a moeda vermelha da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 3 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Caos (vermelho)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Caos (a moeda vermelha da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 3 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-18",
    "tipo": "Devoção",
    "titulo": "Carniçal",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-19",
    "tipo": "Devoção",
    "titulo": "Carniçal",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: +% de vida e regeneracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: +% de vida e regeneracao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-20",
    "tipo": "Devoção",
    "titulo": "Carniçal",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico, Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico, Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-21",
    "tipo": "Devoção",
    "titulo": "Carniçal",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +regeneracao - libera o poder Fome Carniceira (automatico, sem botao)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 9</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Carniçal</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +regeneracao - libera o poder Fome Carniceira (automatico, sem botao)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 9</p>"
   },
   {
    "id": "devocao-22",
    "tipo": "Devoção",
    "titulo": "Guia do Marinheiro",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-23",
    "tipo": "Devoção",
    "titulo": "Guia do Marinheiro",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: resistencia a congelamento e lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: resistencia a congelamento e lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-24",
    "tipo": "Devoção",
    "titulo": "Guia do Marinheiro",
    "grupo": "Nível 29",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: Fisico e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "pontos-28",
@@ -476,49 +476,49 @@
    "tipo": "Devoção",
    "titulo": "Guia do Marinheiro",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: 3% de resistencia fisica e 15% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Guia do Marinheiro</strong>.</p><p class=\"mt dim\">O que ela te dá: 3% de resistencia fisica e 15% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-26",
    "tipo": "Devoção",
-   "titulo": "Encruzilhada - estrela Ascendente",
+   "titulo": "Encruzilhada - estrela Ascendente (roxo)",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Ascendente</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Ascendente (a moeda roxa da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 1 · Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Encruzilhada - estrela Ascendente (roxo)</strong>.</p><p class=\"mt dim\">O que ela te dá: +1 de afinidade Ascendente (a moeda roxa da devocao).</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 1 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-27",
    "tipo": "Devoção",
    "titulo": "Trono Vago",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-28",
    "tipo": "Devoção",
    "titulo": "Trono Vago",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-29",
    "tipo": "Devoção",
    "titulo": "Trono Vago",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-30",
    "tipo": "Devoção",
    "titulo": "Trono Vago",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa e protecao contra atordoamento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 6 · Feérico 9 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Trono Vago</strong>.</p><p class=\"mt dim\">O que ela te dá: estrela de resistencia/defesa e protecao contra atordoamento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 6 · Feérico (verde) 9 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-31",
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 39",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "pontos-38",
@@ -602,42 +602,42 @@
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +35 de OA e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +35 de OA e +10% de velocidade de movimento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-33",
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos) e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: +50% de dano (todos) e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-34",
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: 5% de roubo de vida e +5% de velocidade de ataque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-35",
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico e +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico e +25 de OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-36",
    "tipo": "Devoção",
    "titulo": "Hidra",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico, +4% de OA e resistencia a lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 14</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Hidra</strong>.</p><p class=\"mt dim\">O que ela te dá: dano fisico, +4% de OA e resistencia a lentidao</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 14</p>"
   },
   {
    "id": "devocao-37",
    "tipo": "Devoção",
    "titulo": "Viúva",
    "grupo": "Nível 49",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA (siga a ordem do desenho)</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
   },
   {
    "id": "pontos-48",
@@ -651,119 +651,119 @@
    "tipo": "Devoção",
    "titulo": "Viúva",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-39",
    "tipo": "Devoção",
    "titulo": "Viúva",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-40",
    "tipo": "Devoção",
    "titulo": "Viúva",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio/eter</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-41",
    "tipo": "Devoção",
    "titulo": "Viúva",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Bomba Arcana (-35% resistencia a raio do inimigo) - amarre no Diabo do Vento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 6 · Caos 8 · Feérico 12 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Viúva</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Bomba Arcana (-35% resistencia a raio do inimigo) - amarre no Diabo do Vento</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 6 · Caos (vermelho) 8 · Feérico (verde) 12 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-42",
    "tipo": "Devoção",
    "titulo": "Coroa de Rhowan",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: dano elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: dano elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-43",
    "tipo": "Devoção",
    "titulo": "Coroa de Rhowan",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: Espirito e DA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-44",
    "tipo": "Devoção",
    "titulo": "Coroa de Rhowan",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: OA e 18% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: OA e 18% de resistencia elemental</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-45",
    "tipo": "Devoção",
    "titulo": "Coroa de Rhowan",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: % de dano elemental e de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: % de dano elemental e de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-46",
    "tipo": "Devoção",
    "titulo": "Coroa de Rhowan",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Tempestade Elemental (tira 32 de resistencia elemental) - amarre no Golpe Primevo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Coroa de Rhowan</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Tempestade Elemental (tira 32 de resistencia elemental) - amarre no Golpe Primevo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-47",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de frio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de frio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-48",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de raio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +80% de dano de raio e OA</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-49",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e 15% de resistencia a caos</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 3</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: vida e 15% de resistencia a caos</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-50",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +5% de dano critico e +120% de dano de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 4</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: +5% de dano critico e +120% de dano de eletrochoque</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-51",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio direto e +100% de dano de raio</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 5</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: dano de raio direto e +100% de dano de raio</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-52",
    "tipo": "Devoção",
    "titulo": "Ultos, Pastor das Tempestades",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Mão de Ultos (critico tira 20% da resistencia elemental) - amarre no Totem Wendigo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 6</strong> da constelação <strong>Ultos, Pastor das Tempestades</strong>.</p><p class=\"mt dim\">O que ela te dá: libera o poder Mão de Ultos (critico tira 20% da resistencia elemental) - amarre no Totem Wendigo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-53",
    "tipo": "Devoção",
    "titulo": "Beemote (so as 2 primeiras estrelas)",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +30 de regeneracao de vida por segundo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 1</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +30 de regeneracao de vida por segundo</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "devocao-54",
    "tipo": "Devoção",
    "titulo": "Beemote (so as 2 primeiras estrelas)",
    "grupo": "Nível 50",
-   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +300 de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17</p>"
+   "corpo": "<p>Devoção é o <strong>céu de estrelas</strong> que abre pela ficha do personagem. Você gasta nele os pontos que ganha nos santuários.</p><p class=\"mt\">Abre a Devoção e pega a <strong>estrela 2</strong> da constelação <strong>Beemote (so as 2 primeiras estrelas)</strong>.</p><p class=\"mt dim\">O que ela te dá: +300 de vida</p><p class=\"sub mt\">Afinidade (a \"moeda\" que destrava as próximas constelações) ao fechar esta: Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17</p>"
   },
   {
    "id": "pontos-49",
@@ -1122,7 +1122,7 @@
    "tipo": "Santuário",
    "titulo": "Colina Sepulcral (caverna)",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Colina Sepulcral (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o primeiro da rota, logo no começo da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Colina Sepulcral. Entra na caverna (The Burial Cave) e vai até o fundo, no canto norte — é a mesma caverna do chefe Kyzogg.</p><p class=\"mt\"><span class=\"chip\">Restaurar (pede cristal de eter)</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Feérico — +1 de afinidade Feérico.</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Colina Sepulcral (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o primeiro da rota, logo no começo da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Colina Sepulcral. Entra na caverna (The Burial Cave) e vai até o fundo, no canto norte — é a mesma caverna do chefe Kyzogg.</p><p class=\"mt\"><span class=\"chip\">Restaurar (pede cristal de eter)</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Feérico (verde) — +1 de afinidade Feérico (verde).</p>"
   },
   {
    "id": "santuarios-1",
@@ -1150,7 +1150,7 @@
    "tipo": "Santuário",
    "titulo": "Arredores de Burrwitch (caverna)",
    "grupo": "Ato 1",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Arredores de Burrwitch (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Passagem Inundada, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Arredores de Burrwitch. Entra na caverna (The Burial Cave) da área e vai até o canto leste dela.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Primordial — +1 de afinidade Primordial.</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Arredores de Burrwitch (caverna)</strong>, na parte da história chamada <strong>Ato 1</strong> — é o próximo depois do santuário de Passagem Inundada, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Arredores de Burrwitch. Entra na caverna (The Burial Cave) da área e vai até o canto leste dela.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Primordial (azul) — +1 de afinidade Primordial (azul).</p>"
   },
   {
    "id": "santuarios-5",
@@ -1241,7 +1241,7 @@
    "tipo": "Santuário",
    "titulo": "Profundezas Esquecidas",
    "grupo": "Ato 3",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Profundezas Esquecidas</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Profundezas da Montanha, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Profundezas Esquecidas (a entrada fica na Shaded Basin). Fica logo ao norte de Ungoliax, o chefe da área.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Caos — +1 de afinidade Caos.</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Profundezas Esquecidas</strong>, na parte da história chamada <strong>Ato 3</strong> — é o próximo depois do santuário de Profundezas da Montanha, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Profundezas Esquecidas (a entrada fica na Shaded Basin). Fica logo ao norte de Ungoliax, o chefe da área.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Caos (vermelho) — +1 de afinidade Caos (vermelho).</p>"
   },
   {
    "id": "santuarios-18",
@@ -1304,7 +1304,7 @@
    "tipo": "Santuário",
    "titulo": "Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy)",
    "grupo": "Ato 4",
-   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy)</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Vale de Asterkarn, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Vale de Asterkarn. Fica no extremo leste do vale, ao lado do Avatar de Mogdrogen — só anda com a missão Rhowari Legacy.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Ascendente — +1 de afinidade Ascendente.</p>"
+   "corpo": "<p>Santuário é um <strong>altar quebrado no mapa</strong>. Este fica em <strong>Santuário de Mogdrogen (Vale de Asterkarn - missao Rhowari Legacy)</strong>, na parte da história chamada <strong>Ato 4</strong> — é o próximo depois do santuário de Vale de Asterkarn, seguindo as missões da campanha.</p><p class=\"mt\"><strong>Onde fica:</strong> Portal mais perto: Vale de Asterkarn. Fica no extremo leste do vale, ao lado do Avatar de Mogdrogen — só anda com a missão Rhowari Legacy.</p><p class=\"mt\"><span class=\"chip\">Restaurar</span></p><p class=\"mt\">Restaurar quer dizer: chega perto do altar, aperta nele e entrega o item que ele pedir na tela.</p><p class=\"mt\"><strong>O que você ganha:</strong> 1 ponto de devoção — é o ponto que você gasta na Devoção, na aba Níveis.</p><p class=\"mt\">Ponto deste santuário: Encruzilhada, estrela Ascendente (roxo) — +1 de afinidade Ascendente (roxo).</p>"
   },
   {
    "id": "santuarios-27",
@@ -1602,7 +1602,7 @@
    },
    {
     "rotulo": "Afinidade final da devoção",
-    "texto": "Ascendente 7 · Caos 8 · Feérico 13 · Primordial 17"
+    "texto": "Ascendente (roxo) 7 · Caos (vermelho) 8 · Feérico (verde) 13 · Primordial (azul) 17"
    },
    {
     "rotulo": "Equipamento final (endgame)",
