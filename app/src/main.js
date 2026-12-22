@@ -34,12 +34,17 @@ app.disableHardwareAcceleration();
 /* Rede pela pilha do Chromium (net.fetch): respeita o proxy do
  * sistema, igual ao navegador. O fetch puro do Node ignoraria. */
 updater.setFetch((url, opts) => net.fetch(url, opts));
-/* Gancho de teste (VM Linux/Wine rodando como root): com a variável
- * GUIA_TESTE_SEM_SANDBOX=1, desliga o sandbox do Chromium. A variável
- * é herdada pelos processos filhos (ajudante e relançamento), então o
- * ciclo de update inteiro roda igual. No Windows do usuário, sem a
- * variável, nada muda. */
-if (process.env.GUIA_TESTE_SEM_SANDBOX) app.commandLine.appendSwitch("no-sandbox");
+/* Gancho de teste (VM Linux/Wine rodando como root, atrás de um
+ * proxy com certificado próprio): com a variável
+ * GUIA_TESTE_SEM_SANDBOX=1, desliga o sandbox do Chromium e ignora
+ * o erro de certificado DESSE proxy. A variável é herdada pelos
+ * processos filhos (ajudante e relançamento), então o ciclo de
+ * update inteiro roda igual. No Windows do usuário, sem a variável,
+ * nada muda: sandbox ligado e certificado conferido normalmente. */
+if (process.env.GUIA_TESTE_SEM_SANDBOX) {
+  app.commandLine.appendSwitch("no-sandbox");
+  app.commandLine.appendSwitch("ignore-certificate-errors");
+}
 
 /* ---------- pasta de dados ---------- */
 const userdataArg = argVal("--userdata");
